@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Der VWL-Klassenarbeitstrainer für die 12. Klasse am Wirtschaftsgymnasium.">
+  <title>VWL verstehen – Dein Klassenarbeitstrainer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#start" aria-label="VWL verstehen Startseite">
+        <span class="brand-mark">V</span>
+        <span><strong>VWL verstehen</strong><small>Dein Klassenarbeitstrainer</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <button data-view="start" class="nav-link active"><span>⌂</span> Start & Lernplan</button>
+        <button data-view="learn" class="nav-link"><span>◉</span> Verstehen</button>
+        <button data-view="practice" class="nav-link"><span>✎</span> Üben</button>
+        <button data-view="maps" class="nav-link"><span>⌘</span> Mindmaps</button>
+        <button data-view="podcasts" class="nav-link"><span>◖</span> Podcasts</button>
+        <button data-view="exam" class="nav-link"><span>▤</span> Probeklassenarbeit</button>
+        <button data-view="reference" class="nav-link"><span>≡</span> Formeln & Glossar</button>
+        <button data-view="progress" class="nav-link"><span>◷</span> Mein Lernfortschritt</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="source-note"><span class="dot"></span><span>Inhalte: fachliche Aufbereitung des Themenplans</span></div>
+        <button class="text-button" id="theme-toggle" aria-label="Darstellung wechseln">◐ <span>Darstellung wechseln</span></button>
+      </div>
+    </aside>
+    <main id="main" class="main-content">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Menü öffnen">☰</button>
+        <div class="breadcrumb" id="breadcrumb">Start & Lernplan</div>
+        <div class="top-actions">
+          <span class="streak" id="due-count">0 fällig</span>
+          <button class="icon-button" id="quick-search" aria-label="Glossar durchsuchen">⌕</button>
+        </div>
+      </header>
+      <div id="view-root" tabindex="-1"></div>
+      <footer class="footer">Lernen in deinem Tempo <span>·</span> Ohne Konto, ohne Tracking</footer>
+    </main>
+  </div>
+  <dialog id="dialog" class="app-dialog"></dialog>
+</body>
+</html>
